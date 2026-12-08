@@ -1,0 +1,10 @@
+.env
+.env.*
+!.env.example
+**/secrets.toml
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+/models/
+backend/logs/*.log
